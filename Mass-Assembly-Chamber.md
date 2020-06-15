@@ -21,8 +21,8 @@ Note that if you wish to add more pattern providers or coprocessors, you will ha
 
 # Function
 
-[[https://i.imgur.com/XrV3lTp.jpg]]
+[[https://i.imgur.com/f3P3AUw.png]]
 
-The Mass Assembly Chamber can be right-clicked anywhere to bring up its GUI. From here, you can access the inventories of the pattern providers, which store the patterns available to the assembler. Each pattern provider grants an additional 36 slots of pattern storage space.
+The Mass Assembly Chamber can be right-clicked anywhere to bring up its GUI. From here, you can access the inventories of the pattern providers, which store the patterns available to the assembler. Each pattern provider grants an additional 36 slots of pattern storage space. The search bar at the top of the screen can be used to find existing patterns more easily.
 
-While a crafting operation is in progress, the displays at the bottom-right will show the current recipe as well as various stats about the assembler.
+While a crafting operation is in progress, the displays at the bottom-left will show the current recipe as well as various stats about the assembler.
