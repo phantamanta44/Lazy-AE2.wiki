@@ -1,6 +1,6 @@
-[[https://i.imgur.com/RBZJ4d3.png]]
+[[https://i.imgur.com/orFX047.png]]
 
-Lazy AE2 adds three new processing machines that streamline AE2's default processing workflows. These machines are powered using Forge Energy and don't require an ME network to run. They have configurable sides, although they do not automatically push outputs to adjacent inventories; you'll have to pull them out using item pipes. They're somewhat slow by default, but can be sped up with the installation of acceleration cards at the cost of additional energy consumption.
+Lazy AE2 adds four new processing machines that streamline AE2's default processing workflows. These machines are powered using Forge Energy and don't require an ME network to run. They have configurable sides, although they do not automatically push outputs to adjacent inventories; you'll have to pull them out using item pipes. They're somewhat slow by default, but can be sped up with the installation of acceleration cards at the cost of additional energy consumption.
 
 Additionally, Lazy AE2 offers JEI integration for showing processing machine recipes. This is the recommended way to play with Lazy AE2.
 
@@ -31,3 +31,11 @@ To use the ME Circuit Etcher, the top and bottom slots are loaded with redstone 
 Compared to the inscriber, the ME Circuit Etcher exhibits somewhat less inconvenient behaviour. In particular, it supports configurable sides, stackable slots, and performs the entire circuit etching process in a single step rather than two. Because of this, it is much easier to automate the ME Circuit Etcher than the inscriber.
 
 However, there are some operations the inscriber can do that the ME Circuit Etcher cannot. Specifically, the ME Circuit Etcher cannot make copies of inscriber presses, create printed circuits, or use the inscriber name press. It is also incapable of crafting fluix-plated iron, although this is not a concern once the Fluix Aggregator is available.
+
+# Crystal Energizer
+
+[[https://i.imgur.com/3q7cIkl.png]]
+
+The **Crystal Energizer** performs the operation of crystal charging, which is normally done by the AE2 Charger. The amount of time required to charge a crystal using the AE2 Charger is random and can take, in the worst case, upwards of 30 seconds. The Crystal Energizer, on the other hand, takes a deterministic amount of time to charge a crystal and can be upgraded to increase the processing rate.
+
+To use the Crystal Energizer, an input crystal is placed in the left slot, which is then processed to produce an output in the right slot.
