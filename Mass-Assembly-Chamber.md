@@ -29,7 +29,7 @@ When a crafting task is requested, the Mass Assembly Chamber will add the task t
 
 Once the amount of completed work exceeds a threshold -- by default, 16 work -- the Mass Assembly Chamber will dispatch one queued crafting task. If enough work is completed for more than one task, as many tasks as possible will be dispatched simultaneously. This will cause the ingredients to be consumed from the internal ingredient inventory and will push the crafting result to the output buffer, where it will then re-enter the ME storage network.
 
-## Caveats
+## Other Notes
 
 * A pattern provider's page does not need to be selected to access it; shift-clicking crafting patterns into the Mass Assembly Chamber GUI will insert them into the first empty space in any pattern provider.
 * Because the interface terminal is designed to work with only ME interfaces, the Mass Assembly Chamber's pattern inventory cannot be accessed from an interface terminal.
