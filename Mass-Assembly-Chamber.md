@@ -6,30 +6,33 @@ The **Mass Assembly Chamber** is a multi-block apparatus that provides autocraft
 
 [[https://i.imgur.com/UnIXzKr.png]]
 
-The Mass Assembly Chamber is structured similarly to the classic AE1 molecular assembler. It should be a cuboid with:
+The MA Chamber is structured similarly to the classic AE1 molecular assembler. It should be a cuboid with:
 
 * Edges composed of MA Frame.
 * Walls composed of MA Vent.
 * Exactly one MA Controller in one of the walls.
 * Interior composed of MA Crafting Coprocessors, MA Pattern Providers, and air.
 * At least one MA Pattern Provider.
-* At most 512 blocks of volume.
+* At most 512 blocks of internal volume (i.e. not including the walls).
 
 To finish assembly, right-click the MA Controller. If all is successful, the structure will form and light up blue. The assembler can then be connected to your ME network from the controller.
 
-Note that if you wish to add more pattern providers or coprocessors, you will have to disassemble and reassemble the assembler. This can be done by simply removing any block in the structure, replacing it, then right-clicking the controller again.
+Note that if you wish to add more pattern providers or coprocessors, you will have to disassemble and reassemble the MA Chamber. This can be done by simply removing any block in the structure, replacing it, then right-clicking the controller again.
 
 # Function
 
 [[https://i.imgur.com/f3P3AUw.png]]
 
-The Mass Assembly Chamber can be right-clicked anywhere to bring up its GUI. From here, you can access the inventories of the pattern providers, which each store 36 crafting patterns. Each page of slots in the GUI represents one pattern provider; these can be navigated using the navigation buttons in the GUI or by scrolling with the mouse wheel. If the Mass Assembly Chamber is disassembled, the pattern providers will retain their pattern inventories, but you will not be able to access the patterns without either destroying the providers or re-assembling the multiblock.
+The MA Chamber can be right-clicked anywhere to bring up its GUI. From here, you can access the inventories of the pattern providers, which each store 36 crafting patterns. Each page of slots in the GUI represents one pattern provider; these can be navigated using the navigation buttons in the GUI or by scrolling with the mouse wheel. If the MA Chamber is disassembled, the pattern providers will retain their pattern inventories, but you will not be able to access the patterns without either dismantling the providers or re-assembling the multiblock.
 
-When a crafting task is requested, the Mass Assembly Chamber will add the task to its internal queue, which can hold up to 64 tasks by default. Each tick, the Mass Assembly Chamber will try to do some work. The amount of work done per tick depends on the number of coprocessors; by default, this is 1 work per tick plus an additional 3 work per installed coprocessor. Note that each installed coprocessor will also increase the amount of energy consumed per work done!
+When a crafting task is requested, the MA Chamber will add the task to its internal queue of pending tasks. If the internal queue is filled, the MA Chamber will be unable to accept new tasks until one of the queued tasks has been completed and removed from the queue. The queue size is configurable; by default, it can hold up to 64 pending tasks. However, there is no method of increasing the queue size in-game.
 
-Once the amount of completed work exceeds a threshold -- by default, 16 work -- the Mass Assembly Chamber will dispatch one queued crafting task. If enough work is completed for more than one task, as many tasks as possible will be dispatched simultaneously. This will cause the ingredients to be consumed from the internal ingredient inventory and will push the crafting result to the output buffer, where it will then re-enter the ME storage network.
+The MA Chamber tracks a numeric value called "work", which represents the progress on the current pending crafting tasks. Each tick, the MA Chamber will attempt to do work (i.e. increase the work value). The amount of work done per tick is configurable, and defaults to 1. This work rate can be increased by installing MA Crafting Coprocessors: each installed coprocessor adds an additional bonus to the work done per tick, which defaults to 3. Note that each installed coprocessor will also increase the amount of energy consumed per work done!
+
+Once enough work has been done, the MA Chamber will dispatch a pending crafting task; by default, each task requires 16 completed work. When a task is dispatched, it will be removed from the internal queue, consume ingredients from the internal ingredient inventory, then place the crafting result into the ME storage network. If enough work is done in one tick to complete multiple crafting tasks, then as many tasks as possible will be dispatched simultaneously. This means that with enough coprocessors, it's possible to dispatch the entire crafting queue in a single tick.
 
 ## Other Notes
 
-* A pattern provider's page does not need to be selected to access it; shift-clicking crafting patterns into the Mass Assembly Chamber GUI will insert them into the first empty space in any pattern provider.
-* Because the interface terminal is designed to work with only ME interfaces, the Mass Assembly Chamber's pattern inventory cannot be accessed from an interface terminal.
+* A pattern provider's page does not need to be selected to access it in the GUI; shift-clicking crafting patterns into the Mass Assembly Chamber GUI will insert them into the first empty space in any pattern provider.
+* The order and arrangement of the patterns in the pattern providers does not affect the crafting logic in any way.
+* Because the interface terminal is designed to work with only ME interfaces, the MA Chamber's pattern inventory cannot be accessed from an interface terminal.
