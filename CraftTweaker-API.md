@@ -24,7 +24,7 @@ Removes a recipe from the Pulse Centrifuge.
 
 # `mods.threng.Etcher` -- ME Circuit Etcher
 
-* `addRecipe(ItemStack output, ItemMatcher input, [ItemMatcher topInput, ItemMatcher bottomInput])`
+* `addRecipe(ItemStack output, ItemMatcher input, ItemMatcher topInput, ItemMatcher bottomInput)`
 
 Adds a recipe to the ME Circuit Etcher.
 Note that the items allowed in each slot are determined by the set of existing recipes.
