@@ -9,7 +9,7 @@ The **Mass Assembly Chamber** is a multi-block apparatus that provides autocraft
 The MA Chamber is structured similarly to the classic AE1 molecular assembler. It should be a cuboid with:
 
 * Edges composed of MA Frame.
-* Walls composed of MA Vent.
+* Walls composed of MA Vent, MA Controller, and MA IO Port.
 * Exactly one MA Controller in one of the walls.
 * Interior composed of MA Crafting Coprocessors, MA Pattern Providers, and air.
 * At least one MA Pattern Provider.
@@ -36,3 +36,4 @@ Once enough work has been done, the MA Chamber will dispatch a pending crafting 
 * A pattern provider's page does not need to be selected to access it in the GUI; shift-clicking crafting patterns into the Mass Assembly Chamber GUI will insert them into the first empty space in any pattern provider.
 * The order and arrangement of the patterns in the pattern providers does not affect the crafting logic in any way.
 * Because the interface terminal is designed to work with only ME interfaces, the MA Chamber's pattern inventory cannot be accessed from an interface terminal.
+* The MA IO Port lets you access the MA Chamber's pattern inventory mechanically. You could, for example, place a storage bus facing an IO port to simulate an interface terminal.
