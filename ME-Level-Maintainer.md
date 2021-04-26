@@ -4,7 +4,7 @@ The **ME Level Maintainer** is used to maintain some quantity of an item in the 
 
 [[https://i.imgur.com/1lWrGTZ.jpg]]
 
-To use the ME Level Maintainer, items should be loaded into the left slots to request that they be maintained. Note that these are ghosts slots and that items placed there are not consumed.
+To use the ME Level Maintainer, items should be loaded into the left slots to request that they be maintained. Note that these are ghost slots, so items placed in them are not consumed.
 
 Two quantities can be configured for each entry in the ME Level Maintainer. The left quantity corresponds to the quantity threshold; this is the minimum quantity of the item that should be maintained in the network. The right quantity corresponds to the crafting batch size; this is the amount of the item that should be requested in a crafting operation. Note that the crafting batch size is analogous to the amount requested in the autocrafting request GUI. If the configured batch size is less than the output count for the pattern that handles the crafting, then the ME network will request the pattern's output count, thus over-shooting the configured batch size.
 
